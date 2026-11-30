@@ -1,0 +1,201 @@
+{
+ "titulo": "Posts da semana de 30 de novembro a 6 de dezembro",
+ "eyebrow": "Páginas Solidárias · Instagram",
+ "intro": "Sem fotos novas, esta semana usa o que já temos: o acervo do Livros & Patinhas, a entrega na BECEI e os números de novembro. Dezembro começa com clima de Natal.",
+ "pecas": [
+  {
+   "cod": "SEG",
+   "titulo": "Presente de Natal que ajuda um animal",
+   "funcao": "Venda no Livros & Patinhas",
+   "formato": "Vídeo · 16 s",
+   "dia": "Segunda, 30/11",
+   "hora": "19h",
+   "tipo": "video",
+   "ideia": "Começa com a foto do acervo decorado de Natal. Um livro recebe o selo da patinha e vira presente (sem embrulho), e aparece o passo a passo para comprar. No fim, a foto do Nick com o cachorro: cada compra ajuda um animal.",
+   "midia": [
+    "midia/SEG-v8.mp4"
+   ],
+   "capa": "midia/capa-SEG-v8.jpg",
+   "dica": "Com música de Natal e efeitos sonoros.",
+   "legenda": "Presente de Natal que ajuda um animal 🐾\n\nNo acervo do @livrosepatinhas tem livro para todo tipo de leitor. Você escolhe, chama no Direct deles e o livro vai pelo correio, em pacote caprichado.\n\nE 100% da renda vai para ONGs e protetores de animais em situação de abandono.\n\nUm presente que conta duas histórias: a do livro e a de um animal que ganha cuidado.\n\nNo fim do vídeo, o Nick, um dos fundadores do Páginas Solidárias, na frente das estantes do acervo.\n\n#PáginasSolidárias #LivrosEPatinhas #PresenteDeNatal",
+   "versao": 7
+  },
+  {
+   "cod": "STORY-SEG",
+   "titulo": "Story: Presente de Natal",
+   "funcao": "Chama para o vídeo de segunda",
+   "formato": "Story",
+   "dia": "Segunda, 30/11",
+   "hora": "20h",
+   "tipo": "imagem",
+   "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-SEG-v8.jpg"
+   ],
+   "alts": [
+    "Story: Presente de Natal que ajuda um animal."
+   ],
+   "dica": "",
+   "legenda": "Sem texto: no Story vai só a imagem.",
+   "versao": 6
+  },
+  {
+   "cod": "TER",
+   "titulo": "174 livros na Biblioteca BECEI",
+   "funcao": "Prestação de contas",
+   "formato": "Foto",
+   "dia": "Terça, 01/12",
+   "hora": "12h30",
+   "tipo": "imagem",
+   "ideia": "A foto dos livros em cima da mesa, no dia da entrega, com o número grande: 174 livros para a Biblioteca BECEI, em Paraisópolis.",
+   "midia": [
+    "midia/TER.jpg"
+   ],
+   "alts": [
+    "174 livros para a Biblioteca BECEI, em Paraisópolis. Entrega de 26 de novembro."
+   ],
+   "dica": "",
+   "legenda": "174 livros para a Biblioteca BECEI, em Paraisópolis 📚\n\nNo dia 26 de novembro, o Páginas Solidárias entregou 174 livros à @biblioteca_becei. Agora são histórias novas para a comunidade.\n\nE não para por aí: também doamos para outras bibliotecas públicas e para hospitais infantis e de adultos.\n\nTem livro parado aí? Tudo que tem páginas pode virar impacto. Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros #Paraisópolis",
+   "versao": 1
+  },
+  {
+   "cod": "QUA",
+   "titulo": "Como chega o seu livro?",
+   "funcao": "Venda no Livros & Patinhas",
+   "formato": "Vídeo · 15 s",
+   "dia": "Quarta, 02/12",
+   "hora": "19h",
+   "tipo": "video",
+   "ideia": "Uma caixa aberta recebe o livro, o marca-páginas e os mimos; a caixa fecha e vai pela linha pontilhada até uma casinha. No fim: 100% da renda para ONGs e protetores de animais.",
+   "midia": [
+    "midia/QUA.mp4"
+   ],
+   "capa": "midia/capa-QUA.jpg",
+   "dica": "Com música animada e efeitos sonoros.",
+   "legenda": "Como chega o seu livro? 📦\n\nVocê escolhe no acervo do @livrosepatinhas e chama no Direct deles. O pacote sai caprichado: o livro, um marca-páginas e alguns mimos. E vai pelo correio até a sua casa.\n\n100% da renda vai para ONGs e protetores de animais em situação de abandono.\n\n#PáginasSolidárias #LivrosEPatinhas",
+   "versao": 1
+  },
+  {
+   "cod": "STORY-QUA",
+   "titulo": "Story: Como chega o seu livro?",
+   "funcao": "Chama para o vídeo de quarta",
+   "formato": "Story",
+   "dia": "Quarta, 02/12",
+   "hora": "20h",
+   "tipo": "imagem",
+   "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-QUA.jpg"
+   ],
+   "alts": [
+    "Story: Como chega o seu livro? Com marca-páginas e alguns mimos."
+   ],
+   "dica": "",
+   "legenda": "Sem texto: no Story vai só a imagem.",
+   "versao": 1
+  },
+  {
+   "cod": "QUI",
+   "titulo": "Novembro em números",
+   "funcao": "Prestação de contas",
+   "formato": "Carrossel · 4 imagens",
+   "dia": "Quinta, 03/12",
+   "hora": "12h30",
+   "tipo": "carrossel",
+   "ideia": "532 livros chegaram em doação em novembro. As três pilhas (61, 198 e 273) mostram como uma doação puxou a outra. Depois, os 174 que já foram para a BECEI, e o convite para dezembro.",
+   "midia": [
+    "midia/QUI-1.jpg",
+    "midia/QUI-2.jpg",
+    "midia/QUI-3.jpg",
+    "midia/QUI-4.jpg"
+   ],
+   "alts": [
+    "Novembro: 532 livros chegaram em doação.",
+    "Uma doação puxou a outra: 61, 198 e 273 livros.",
+    "174 livros para a Biblioteca BECEI, em Paraisópolis, no dia 26/11.",
+    "Dezembro chegou. Tem livro parado aí? Manda no Direct."
+   ],
+   "dica": "",
+   "legenda": "Novembro em números 📚\n\n532 livros chegaram em doação neste mês. Uma doação puxou a outra: 61, depois 198, depois 273.\n\nE já saiu livro também: 174 foram para a @biblioteca_becei, em Paraisópolis, no dia 26.\n\nCada livro ganha um destino: venda no @livrosepatinhas, com a renda para ONGs e protetores de animais, doação para bibliotecas públicas e hospitais, ou reciclagem com a @tramahsustentabilidade.\n\nDezembro chegou. Tem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros",
+   "versao": 1
+  },
+  {
+   "cod": "SEX",
+   "titulo": "Neste Natal, doe um livro",
+   "funcao": "Pedido de doação",
+   "formato": "Vídeo · 15 s",
+   "dia": "Sexta, 04/12",
+   "hora": "19h",
+   "tipo": "video",
+   "ideia": "Livros deitados caem um a um e montam uma árvore de Natal; o coração do nosso logo vira a estrela. Depois: tudo que tem páginas pode virar impacto. Manda no Direct.",
+   "midia": [
+    "midia/SEX.mp4"
+   ],
+   "capa": "midia/capa-SEX.jpg",
+   "dica": "Com música de Natal e efeitos sonoros.",
+   "legenda": "Neste Natal, doe um livro 🎄\n\nAquele livro que já foi lido pode virar o presente de outra pessoa. Romance, didático, infantil, gibi, revista, apostila: tudo que tem páginas pode virar impacto.\n\nOs livros que chegam viram leitura em bibliotecas públicas e hospitais, renda para ONGs e protetores de animais pelo @livrosepatinhas, ou reciclagem com a @tramahsustentabilidade.\n\nManda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros #Natal",
+   "versao": 1
+  },
+  {
+   "cod": "STORY-SEX",
+   "titulo": "Story: Neste Natal, doe um livro",
+   "funcao": "Chama para o vídeo de sexta",
+   "formato": "Story",
+   "dia": "Sexta, 04/12",
+   "hora": "20h",
+   "tipo": "imagem",
+   "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-SEX.jpg"
+   ],
+   "alts": [
+    "Story: Neste Natal, doe um livro. Manda no Direct ou pelo site."
+   ],
+   "dica": "",
+   "legenda": "Sem texto: no Story vai só a imagem.",
+   "versao": 1
+  },
+  {
+   "cod": "SAB",
+   "titulo": "Qual é o seu livro de férias?",
+   "funcao": "Conversa com quem segue",
+   "formato": "Carrossel · 4 imagens",
+   "dia": "Sábado, 05/12",
+   "hora": "10h30",
+   "tipo": "carrossel",
+   "ideia": "Uma brincadeira para as férias: aventura, mistério, romance ou fantasia? Ou aquele clássico que ficou para depois? Termina no acervo do Livros & Patinhas, onde cada compra ajuda um animal.",
+   "midia": [
+    "midia/SAB-1.jpg",
+    "midia/SAB-2.jpg",
+    "midia/SAB-3.jpg",
+    "midia/SAB-4.jpg"
+   ],
+   "alts": [
+    "Qual é o seu livro de férias?",
+    "Você é de qual? Aventura, mistério, romance ou fantasia.",
+    "Ou aquele clássico que ficou para depois? Conta nos comentários.",
+    "Achou o seu? Tem de tudo no acervo do @livrosepatinhas, e cada compra ajuda um animal."
+   ],
+   "dica": "",
+   "legenda": "Qual é o seu livro de férias? ☀️\n\nAventura, mistério, romance, fantasia ou aquele clássico que ficou para depois? Conta nos comentários!\n\nAchou o seu? O acervo do @livrosepatinhas tem de tudo, e cada compra ajuda um animal: 100% da renda vai para ONGs e protetores de animais em situação de abandono. É só chamar no Direct deles.\n\n#PáginasSolidárias #LivrosEPatinhas #Férias",
+   "versao": 1
+  },
+  {
+   "cod": "DOM",
+   "titulo": "Tem livro parado aí?",
+   "funcao": "Pedido de doação",
+   "formato": "Vídeo · 11 s",
+   "dia": "Domingo, 06/12",
+   "hora": "10h30",
+   "tipo": "video",
+   "ideia": "A palavra \"parado\" vira o primeiro livro de uma pilha; os outros caem em cima (romance, didático, infantil, rabiscado, rasgado), e a pilha vira a mensagem no Direct. É um dos vídeos guardados, agora com música animada.",
+   "midia": [
+    "midia/DOM.mp4"
+   ],
+   "capa": "midia/capa-DOM.jpg",
+   "dica": "Com música animada e efeitos sonoros.",
+   "legenda": "Tem livro parado aí?\n\nRomance, didático, infantil, rabiscado, rasgado: todo livro serve. Tudo que tem páginas pode virar impacto.\n\nOs que dá para ler vão para bibliotecas públicas, como a @biblioteca_becei, e para hospitais. Os que dá para vender ajudam ONGs e protetores de animais pelo @livrosepatinhas. E os que não têm mais jeito seguem para a reciclagem com a @tramahsustentabilidade.\n\nÉ só mandar uma mensagem no Direct ou pelo site, no link da bio. A gente responde rapidinho.\n\n#DoeLivros #PáginasSolidárias",
+   "versao": 1
+  }
+ ]
+}

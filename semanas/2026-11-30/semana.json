@@ -66,14 +66,14 @@
    "dia": "Quarta, 02/12",
    "hora": "19h",
    "tipo": "video",
-   "ideia": "Uma caixa aberta recebe o livro, o marca-páginas e os mimos; a caixa fecha e vai pela linha pontilhada até uma casinha. No fim: 100% da renda para ONGs e protetores de animais.",
+   "ideia": "Com as fotos de verdade: o envelope do Livros & Patinhas com o livro, e etiquetas aparecem apontando o marca-páginas, o livro e os mimos. Depois, os pacotes prontos para o correio (com os nomes e endereços borrados). No fim: 100% da renda para ONGs e protetores de animais.",
    "midia": [
-    "midia/QUA.mp4"
+    "midia/QUA-v2.mp4"
    ],
-   "capa": "midia/capa-QUA.jpg",
+   "capa": "midia/capa-QUA-v2.jpg",
    "dica": "Com música animada e efeitos sonoros.",
-   "legenda": "Como chega o seu livro? 📦\n\nVocê escolhe no acervo do @livrosepatinhas e chama no Direct deles. O pacote sai caprichado: o livro, um marca-páginas e alguns mimos. E vai pelo correio até a sua casa.\n\n100% da renda vai para ONGs e protetores de animais em situação de abandono.\n\n#PáginasSolidárias #LivrosEPatinhas",
-   "versao": 1
+   "legenda": "Como chega o seu livro? 📦\n\nVocê escolhe no acervo do @livrosepatinhas e chama no Direct deles. O livro vai no envelope do Livros & Patinhas, com marca-páginas e alguns mimos, pelo correio até a sua casa.\n\n100% da renda vai para ONGs e protetores de animais em situação de abandono.\n\n#PáginasSolidárias #LivrosEPatinhas",
+   "versao": 2
   },
   {
    "cod": "STORY-QUA",
@@ -85,14 +85,14 @@
    "tipo": "imagem",
    "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
    "midia": [
-    "midia/STORY-QUA.jpg"
+    "midia/STORY-QUA-v2.jpg"
    ],
    "alts": [
     "Story: Como chega o seu livro? Com marca-páginas e alguns mimos."
    ],
    "dica": "",
    "legenda": "Sem texto: no Story vai só a imagem.",
-   "versao": 1
+   "versao": 2
   },
   {
    "cod": "QUI",

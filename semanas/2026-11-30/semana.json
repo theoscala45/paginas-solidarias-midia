@@ -102,22 +102,22 @@
    "dia": "Quinta, 03/12",
    "hora": "12h30",
    "tipo": "carrossel",
-   "ideia": "532 livros chegaram em doação em novembro. As três pilhas (61, 198 e 273) mostram como uma doação puxou a outra. Depois, os 174 que já foram para a BECEI, e o convite para dezembro.",
+   "ideia": "532 livros chegaram em doação em novembro. As três pilhas (61, 198 e 273) mostram como uma doação puxou a outra. Depois, para onde vão os livros, e o convite para dezembro. A BECEI fica só no post de terça, para não repetir.",
    "midia": [
-    "midia/QUI-1.jpg",
-    "midia/QUI-2.jpg",
-    "midia/QUI-3.jpg",
-    "midia/QUI-4.jpg"
+    "midia/QUIv2-1.jpg",
+    "midia/QUIv2-2.jpg",
+    "midia/QUIv2-3.jpg",
+    "midia/QUIv2-4.jpg"
    ],
    "alts": [
     "Novembro: 532 livros chegaram em doação.",
     "Uma doação puxou a outra: 61, 198 e 273 livros.",
-    "174 livros para a Biblioteca BECEI, em Paraisópolis, no dia 26/11.",
+    "Cada livro ganha um destino: venda no @livrosepatinhas, bibliotecas públicas, hospitais e reciclagem com a @tramahsustentabilidade.",
     "Dezembro chegou. Tem livro parado aí? Manda no Direct."
    ],
    "dica": "",
-   "legenda": "Novembro em números 📚\n\n532 livros chegaram em doação neste mês. Uma doação puxou a outra: 61, depois 198, depois 273.\n\nE já saiu livro também: 174 foram para a @biblioteca_becei, em Paraisópolis, no dia 26.\n\nCada livro ganha um destino: venda no @livrosepatinhas, com a renda para ONGs e protetores de animais, doação para bibliotecas públicas e hospitais, ou reciclagem com a @tramahsustentabilidade.\n\nDezembro chegou. Tem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros",
-   "versao": 1
+   "legenda": "Novembro em números 📚\n\n532 livros chegaram em doação neste mês. Uma doação puxou a outra: 61, depois 198, depois 273.\n\nCada livro ganha um destino: venda no @livrosepatinhas, com a renda para ONGs e protetores de animais, doação para bibliotecas públicas e hospitais, ou reciclagem com a @tramahsustentabilidade.\n\nDezembro chegou. Tem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros",
+   "versao": 2
   },
   {
    "cod": "SEX",
@@ -182,20 +182,30 @@
   },
   {
    "cod": "DOM",
-   "titulo": "Tem livro parado aí?",
-   "funcao": "Pedido de doação",
-   "formato": "Vídeo · 11 s",
+   "titulo": "Doação para o Hospital da Mulher",
+   "funcao": "Notícia da ação",
+   "formato": "Carrossel · 5 imagens",
    "dia": "Domingo, 06/12",
    "hora": "10h30",
-   "tipo": "video",
-   "ideia": "A palavra \"parado\" vira o primeiro livro de uma pilha; os outros caem em cima (romance, didático, infantil, rabiscado, rasgado), e a pilha vira a mensagem no Direct. É um dos vídeos guardados, agora com música animada.",
+   "tipo": "carrossel",
+   "versao": 1,
+   "ideia": "Pelo segundo ano, a ação no Hospital da Mulher. Uma imagem para cada item da doação, com as fotos reais: 72 livros de passatempo, 80 livros de colorir e 60 caixas de lápis de cor. No fim, quando será a entrega e o agradecimento a quem doou. Um lápis de cor passa de uma imagem para a outra.",
    "midia": [
-    "midia/DOM.mp4"
+    "midia/DOMH-1.jpg",
+    "midia/DOMH-2.jpg",
+    "midia/DOMH-3.jpg",
+    "midia/DOMH-4.jpg",
+    "midia/DOMH-5.jpg"
    ],
-   "capa": "midia/capa-DOM.jpg",
-   "dica": "Com música animada e efeitos sonoros.",
-   "legenda": "Tem livro parado aí?\n\nRomance, didático, infantil, rabiscado, rasgado: todo livro serve. Tudo que tem páginas pode virar impacto.\n\nOs que dá para ler vão para bibliotecas públicas, como a @biblioteca_becei, e para hospitais. Os que dá para vender ajudam ONGs e protetores de animais pelo @livrosepatinhas. E os que não têm mais jeito seguem para a reciclagem com a @tramahsustentabilidade.\n\nÉ só mandar uma mensagem no Direct ou pelo site, no link da bio. A gente responde rapidinho.\n\n#DoeLivros #PáginasSolidárias",
-   "versao": 1
+   "alts": [
+    "Pelo segundo ano, vamos ao Hospital da Mulher.",
+    "72 livros de passatempo: caça-palavras, palavras cruzadas, sudoku e atividades divertidas.",
+    "80 livros de colorir.",
+    "60 caixas de lápis de cor, com 12 lápis em cada.",
+    "Na segunda quinzena de dezembro, levamos tudo ao Hospital da Mulher. Obrigado a quem doou!"
+   ],
+   "dica": "Entra no lugar do vídeo \"Tem livro parado aí?\", que volta a ficar guardado.",
+   "legenda": "Pelo segundo ano, o Páginas Solidárias vai ao Hospital da Mulher 💛\n\nRecebemos a doação de:\n📚 72 livros de passatempo: caça-palavras, palavras cruzadas, sudoku e atividades divertidas\n🎨 80 livros de colorir\n✏️ 60 caixas de lápis de cor, com 12 lápis em cada\n\nNa segunda quinzena de dezembro, quando terminarem as aulas, o Theo e o Nick levam tudo ao @hospitaldamulher.sp, hospital do SUS. Muitas mulheres em tratamento passam horas por lá, e um livro de colorir ou um caça-palavras ajuda esse tempo a passar mais leve.\n\nObrigado a quem doou!\n\n#PáginasSolidárias #HospitalDaMulher #Doação"
   }
  ]
 }

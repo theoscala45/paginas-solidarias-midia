@@ -66,14 +66,14 @@
    "dia": "Quarta, 02/12",
    "hora": "19h",
    "tipo": "video",
-   "ideia": "Com as fotos de verdade: o envelope do Livros & Patinhas com o livro, e etiquetas aparecem apontando o marca-páginas, o livro e os mimos. Depois, os pacotes prontos para o correio (com os nomes e endereços borrados). No fim: 100% da renda para ONGs e protetores de animais.",
+   "ideia": "Começa com a foto de um pedido que chegou: os livros, o marca-páginas e os mimos, cada um com uma etiqueta (o nome no bilhete foi borrado). Depois, a pilha de pacotes prontos para o correio, com os endereços borrados. No fim: 100% da renda para ONGs e protetores de animais.",
    "midia": [
-    "midia/QUA-v2.mp4"
+    "midia/QUA-v6.mp4"
    ],
-   "capa": "midia/capa-QUA-v2.jpg",
+   "capa": "midia/capa-QUA-v6.jpg",
    "dica": "Com música animada e efeitos sonoros.",
    "legenda": "Como chega o seu livro? 📦\n\nVocê escolhe no acervo do @livrosepatinhas e chama no Direct deles. O livro vai no envelope do Livros & Patinhas, com marca-páginas e alguns mimos, pelo correio até a sua casa.\n\n100% da renda vai para ONGs e protetores de animais em situação de abandono.\n\n#PáginasSolidárias #LivrosEPatinhas",
-   "versao": 2
+   "versao": 5
   },
   {
    "cod": "STORY-QUA",
@@ -85,39 +85,43 @@
    "tipo": "imagem",
    "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
    "midia": [
-    "midia/STORY-QUA-v2.jpg"
+    "midia/STORY-QUA-v6.jpg"
    ],
    "alts": [
     "Story: Como chega o seu livro? Com marca-páginas e alguns mimos."
    ],
    "dica": "",
    "legenda": "Sem texto: no Story vai só a imagem.",
-   "versao": 2
+   "versao": 4
   },
   {
    "cod": "QUI",
-   "titulo": "Novembro em números",
+   "titulo": "Prestação de contas de novembro",
    "funcao": "Prestação de contas",
-   "formato": "Carrossel · 4 imagens",
+   "formato": "Carrossel · 6 imagens",
    "dia": "Quinta, 03/12",
    "hora": "12h30",
    "tipo": "carrossel",
-   "ideia": "532 livros chegaram em doação em novembro. As três pilhas (61, 198 e 273) mostram como uma doação puxou a outra. Depois, para onde vão os livros, e o convite para dezembro. A BECEI fica só no post de terça, para não repetir.",
+   "ideia": "O mês inteiro num carrossel: os 532 livros que chegaram, as vendas do Livros & Patinhas (91 livros, R$ 3.500) e para quem foi cada real, pago em 1º de dezembro. Sem CPF, chave Pix nem nome das protetoras: só o nome dos projetos e o valor.",
    "midia": [
-    "midia/QUIv2-1.jpg",
-    "midia/QUIv2-2.jpg",
-    "midia/QUIv2-3.jpg",
-    "midia/QUIv2-4.jpg"
+    "midia/QUIv3-1.jpg",
+    "midia/QUIv3-2.jpg",
+    "midia/QUIv3-3.jpg",
+    "midia/QUIv3-4.jpg",
+    "midia/QUIv3-5.jpg",
+    "midia/QUIv3-6.jpg"
    ],
    "alts": [
-    "Novembro: 532 livros chegaram em doação.",
+    "Prestação de contas de novembro: 532 livros chegaram em doação.",
     "Uma doação puxou a outra: 61, 198 e 273 livros.",
+    "No Livros & Patinhas: 91 livros vendidos e R$ 3.500 arrecadados em novembro, 100% doados.",
+    "Para quem foi cada real: Abrigo Amigo R$ 1.200, Projeto Ajuda Pet SJC R$ 800, Bichineos R$ 750 e Pelos Patas R$ 750.",
     "Cada livro ganha um destino: venda no @livrosepatinhas, bibliotecas públicas, hospitais e reciclagem com a @tramahsustentabilidade.",
     "Dezembro chegou. Tem livro parado aí? Manda no Direct."
    ],
    "dica": "",
-   "legenda": "Novembro em números 📚\n\n532 livros chegaram em doação neste mês. Uma doação puxou a outra: 61, depois 198, depois 273.\n\nCada livro ganha um destino: venda no @livrosepatinhas, com a renda para ONGs e protetores de animais, doação para bibliotecas públicas e hospitais, ou reciclagem com a @tramahsustentabilidade.\n\nDezembro chegou. Tem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros",
-   "versao": 2
+   "legenda": "Prestação de contas de novembro 📚🐾\n\n532 livros chegaram em doação neste mês. Uma doação puxou a outra: 61, depois 198, depois 273.\n\nNo @livrosepatinhas, foram 91 livros vendidos e R$ 3.500 arrecadados. 100% foi doado, em 1º de dezembro, para 4 protetores e ONGs de animais:\n🐾 Abrigo Amigo: R$ 1.200\n🐾 Projeto Ajuda Pet SJC: R$ 800\n🐾 Bichineos (@bichineosbichineos): R$ 750\n🐾 Pelos Patas: R$ 750\n\nE cada livro ganha um destino: venda no Livros & Patinhas, bibliotecas públicas, hospitais ou reciclagem com a @tramahsustentabilidade.\n\nDezembro chegou. Tem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #LivrosEPatinhas #PrestaçãoDeContas",
+   "versao": 3
   },
   {
    "cod": "SEX",

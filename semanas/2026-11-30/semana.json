@@ -192,14 +192,14 @@
    "dia": "Domingo, 06/12",
    "hora": "10h30",
    "tipo": "carrossel",
-   "versao": 1,
+   "versao": 2,
    "ideia": "Pelo segundo ano, a ação no Hospital da Mulher. Uma imagem para cada item da doação, com as fotos reais: 72 livros de passatempo, 80 livros de colorir e 60 caixas de lápis de cor. No fim, quando será a entrega e o agradecimento a quem doou. Um lápis de cor passa de uma imagem para a outra.",
    "midia": [
-    "midia/DOMH-1.jpg",
-    "midia/DOMH-2.jpg",
-    "midia/DOMH-3.jpg",
-    "midia/DOMH-4.jpg",
-    "midia/DOMH-5.jpg"
+    "midia/DOMHv2-1.jpg",
+    "midia/DOMHv2-2.jpg",
+    "midia/DOMHv2-3.jpg",
+    "midia/DOMHv2-4.jpg",
+    "midia/DOMHv2-5.jpg"
    ],
    "alts": [
     "Pelo segundo ano, vamos ao Hospital da Mulher.",
@@ -209,7 +209,7 @@
     "Na segunda quinzena de dezembro, levamos tudo ao Hospital da Mulher. Obrigado a quem doou!"
    ],
    "dica": "Entra no lugar do vídeo \"Tem livro parado aí?\", que volta a ficar guardado.",
-   "legenda": "Pelo segundo ano, o Páginas Solidárias vai ao Hospital da Mulher 💛\n\nRecebemos a doação de:\n📚 72 livros de passatempo: caça-palavras, palavras cruzadas, sudoku e atividades divertidas\n🎨 80 livros de colorir\n✏️ 60 caixas de lápis de cor, com 12 lápis em cada\n\nNa segunda quinzena de dezembro, quando terminarem as aulas, o Theo e o Nick levam tudo ao @hospitaldamulher.sp, hospital do SUS. Muitas mulheres em tratamento passam horas por lá, e um livro de colorir ou um caça-palavras ajuda esse tempo a passar mais leve.\n\nObrigado a quem doou!\n\n#PáginasSolidárias #HospitalDaMulher #Doação"
+   "legenda": "Pelo segundo ano, o Páginas Solidárias vai ao Hospital da Mulher 💛\n\nRecebemos a doação de:\n📚 72 livros de passatempo: caça-palavras, palavras cruzadas, sudoku e atividades divertidas\n🎨 80 livros de colorir\n✏️ 60 caixas de lápis de cor, com 12 lápis em cada\n\nNa segunda quinzena de dezembro, quando terminarem as aulas, o Theo e o Nick levam tudo ao Hospital da Mulher, hospital do SUS. Muitas mulheres em tratamento passam horas por lá, e um livro de colorir ou um caça-palavras ajuda esse tempo a passar mais leve.\n\nObrigado a quem doou!\n\n#PáginasSolidárias #HospitalDaMulher #Doação"
   }
  ]
 }

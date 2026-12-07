@@ -74,14 +74,14 @@
    "dia": "Quarta, 09/12",
    "hora": "19h",
    "tipo": "video",
-   "ideia": "A foto dos 7 pacotes que saíram para o correio (todas as etiquetas borradas), com o selo \"7 pacotes, cada um com mais de um livro\". Depois, a foto de uma cliente que recebeu e postou nos Stories. No fim: presente de Natal que ajuda um animal.",
+   "ideia": "A foto dos pacotes saindo para o correio (todas as etiquetas borradas), com o selo \"Pacotes saindo para o correio\". Depois, a foto nova que uma cliente mandou: o cachorro dela com os livros que chegaram. No fim: presente de Natal que ajuda um animal.",
    "midia": [
-    "midia/QUA.mp4"
+    "midia/QUA-v3.mp4"
    ],
-   "capa": "midia/capa-QUA.jpg",
-   "dica": "Com música de Natal e efeitos sonoros. A foto da cliente é a da semana passada; se chegarem fotos novas de quem recebeu, eu troco.",
-   "legenda": "Mais pedidos a caminho 📦\n\nEsta semana, mais 7 pacotes do @livrosepatinhas saíram para o correio, cada um com mais de um livro. E quando chegam, viram foto nos Stories de quem recebeu 💛\n\nPresente de Natal que ajuda um animal: 100% da renda vai para ONGs e protetores de animais em situação de abandono. Escolha no acervo e chame no Direct deles.\n\n#PáginasSolidárias #LivrosEPatinhas #PresenteDeNatal",
-   "versao": 1
+   "capa": "midia/capa-QUA-v3.jpg",
+   "dica": "Com música de Natal e efeitos sonoros.",
+   "legenda": "Mais pedidos a caminho 📦\n\nEsta semana, mais pacotes do @livrosepatinhas saíram para o correio. E quando chegam, viram foto nos Stories de quem recebeu 💛\n\nPresente de Natal que ajuda um animal: 100% da renda vai para ONGs e protetores de animais em situação de abandono. Escolha no acervo e chame no Direct deles.\n\n#PáginasSolidárias #LivrosEPatinhas #PresenteDeNatal",
+   "versao": 3
   },
   {
    "cod": "STORY-QUA",
@@ -93,13 +93,13 @@
    "tipo": "imagem",
    "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
    "midia": [
-    "midia/STORY-QUA.jpg"
+    "midia/STORY-QUA-v3.jpg"
    ],
    "alts": [
     "Story: Mais pedidos a caminho. Presente de Natal que ajuda um animal."
    ],
    "legenda": "Sem texto: no Story vai só a imagem.",
-   "versao": 1,
+   "versao": 2,
    "dica": ""
   },
   {

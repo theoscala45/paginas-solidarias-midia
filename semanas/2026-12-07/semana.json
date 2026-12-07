@@ -1,0 +1,215 @@
+{
+ "titulo": "Posts da semana de 7 a 13 de dezembro",
+ "eyebrow": "Páginas Solidárias · Instagram",
+ "intro": "Uma semana com fotos de verdade: a reciclagem da Tramah com o certificado, os 237 livros de dezembro (com o suspense dos 29), os pedidos saindo para o correio e o Cantinho da Leitura.",
+ "pecas": [
+  {
+   "cod": "SEG",
+   "titulo": "81 kg longe do lixo",
+   "funcao": "Prestação de contas: reciclagem",
+   "formato": "Vídeo · 16 s",
+   "dia": "Segunda, 07/12",
+   "hora": "19h",
+   "tipo": "video",
+   "ideia": "Começa com a foto real da pilha de papel e o número 81 kg, que vira um selo e acompanha o vídeo. Depois, as outras fotos da Tramah, os números do certificado (água, energia, gás carbônico e árvore) e o certificado inteiro, só com o campo do contato coberto.",
+   "midia": [
+    "midia/SEG-v2.mp4"
+   ],
+   "capa": "midia/capa-SEG.jpg",
+   "dica": "Com música animada e efeitos sonoros.",
+   "legenda": "81 kg de papel longe do lixo ♻️\n\nNem todo livro que chega dá para doar ou vender. Os livros e papéis que não dá para aproveitar vão para a reciclagem com a @tramahsustentabilidade.\n\nEm novembro, foram 81 kg de papel reciclado. Segundo o certificado da Tramah, isso significa cerca de 2.106 litros de água e 324 kWh de energia economizados, 202 kg de gás carbônico a menos no ar e 1,6 árvore preservada.\n\nTudo que tem páginas pode virar impacto. Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #Reciclagem #DoeLivros",
+   "versao": 2
+  },
+  {
+   "cod": "STORY-SEG",
+   "titulo": "Story: 81 kg longe do lixo",
+   "funcao": "Chama para o vídeo de segunda",
+   "formato": "Story",
+   "dia": "Segunda, 07/12",
+   "hora": "20h",
+   "tipo": "imagem",
+   "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-SEG.jpg"
+   ],
+   "alts": [
+    "Story: 81 kg de papel longe do lixo. Com certificado da Tramah."
+   ],
+   "legenda": "Sem texto: no Story vai só a imagem.",
+   "versao": 1,
+   "dica": ""
+  },
+  {
+   "cod": "TER",
+   "titulo": "237 livros na primeira semana de dezembro",
+   "funcao": "Prestação de contas",
+   "formato": "Carrossel · 5 imagens",
+   "dia": "Terça, 08/12",
+   "hora": "12h30",
+   "tipo": "carrossel",
+   "ideia": "Os 237 livros que chegaram na primeira semana de dezembro e o destino de cada um. Na quarta imagem, o suspense: 29 livros vão para um destino especial, que contamos em breve (sem citar a Cultura Inglesa).",
+   "midia": [
+    "midia/TERv2-1.jpg",
+    "midia/TERv2-2.jpg",
+    "midia/TERv2-3.jpg",
+    "midia/TERv2-4.jpg",
+    "midia/TERv2-5.jpg"
+   ],
+   "alts": [
+    "Na primeira semana de dezembro, 237 livros chegaram.",
+    "65 para o Livros & Patinhas e 57 para a Biblioteca BECEI.",
+    "22 livros infantis para o Cantinho da Leitura e 64 para a reciclagem.",
+    "E 29 livros vão para um destino especial. Contamos em breve.",
+    "Tem livro parado aí? Manda no Direct."
+   ],
+   "legenda": "237 livros chegaram na primeira semana de dezembro 📚\n\nNa primeira semana de dezembro, 237 livros chegaram ao Páginas Solidárias. E cada um já tem destino:\n📚 65 para o @livrosepatinhas, com renda para ONGs e protetores de animais\n📚 57 para a @biblioteca_becei, em Paraisópolis\n📚 22 livros infantis para o Cantinho da Leitura, no Hospital Infantil Darcy Vargas\n♻️ 64 para a reciclagem com a @tramahsustentabilidade\n\nE 29 vão para um destino especial... contamos em breve 👀\n\nTem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros",
+   "versao": 2,
+   "dica": ""
+  },
+  {
+   "cod": "QUA",
+   "titulo": "Mais pedidos a caminho",
+   "funcao": "Venda no Livros & Patinhas",
+   "formato": "Vídeo · 14 s",
+   "dia": "Quarta, 09/12",
+   "hora": "19h",
+   "tipo": "video",
+   "ideia": "A foto dos 7 pacotes que saíram para o correio (todas as etiquetas borradas), com o selo \"7 pacotes, cada um com mais de um livro\". Depois, a foto de uma cliente que recebeu e postou nos Stories. No fim: presente de Natal que ajuda um animal.",
+   "midia": [
+    "midia/QUA.mp4"
+   ],
+   "capa": "midia/capa-QUA.jpg",
+   "dica": "Com música de Natal e efeitos sonoros. A foto da cliente é a da semana passada; se chegarem fotos novas de quem recebeu, eu troco.",
+   "legenda": "Mais pedidos a caminho 📦\n\nEsta semana, mais 7 pacotes do @livrosepatinhas saíram para o correio, cada um com mais de um livro. E quando chegam, viram foto nos Stories de quem recebeu 💛\n\nPresente de Natal que ajuda um animal: 100% da renda vai para ONGs e protetores de animais em situação de abandono. Escolha no acervo e chame no Direct deles.\n\n#PáginasSolidárias #LivrosEPatinhas #PresenteDeNatal",
+   "versao": 1
+  },
+  {
+   "cod": "STORY-QUA",
+   "titulo": "Story: Mais pedidos a caminho",
+   "funcao": "Chama para o vídeo de quarta",
+   "formato": "Story",
+   "dia": "Quarta, 09/12",
+   "hora": "20h",
+   "tipo": "imagem",
+   "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-QUA.jpg"
+   ],
+   "alts": [
+    "Story: Mais pedidos a caminho. Presente de Natal que ajuda um animal."
+   ],
+   "legenda": "Sem texto: no Story vai só a imagem.",
+   "versao": 1,
+   "dica": ""
+  },
+  {
+   "cod": "QUI",
+   "titulo": "+22 livros para o Cantinho da Leitura",
+   "funcao": "Notícia da doação",
+   "formato": "Foto",
+   "dia": "Quinta, 10/12",
+   "hora": "12h30",
+   "tipo": "imagem",
+   "ideia": "A foto do Cantinho da Leitura no Hospital Infantil Darcy Vargas, com o número grande: mais 22 livros infantis para as estantes.",
+   "midia": [
+    "midia/QUI.jpg"
+   ],
+   "alts": [
+    "Cantinho da Leitura: mais 22 livros infantis para as estantes. Hospital Infantil Darcy Vargas."
+   ],
+   "legenda": "Mais 22 livros infantis para o Cantinho da Leitura 📖\n\nO Cantinho da Leitura Páginas Solidárias fica dentro do Hospital Infantil Darcy Vargas e já recebeu mais de 200 livros infantis. Agora chegaram mais 22, para as crianças lerem enquanto estão no hospital.\n\nPequenos leitores. Grandes futuros.\n\nTem livro infantil parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #CantinhoDaLeitura #DoeLivros",
+   "versao": 1,
+   "dica": ""
+  },
+  {
+   "cod": "SEX",
+   "titulo": "Tem livro parado aí?",
+   "funcao": "Pedido de doação",
+   "formato": "Vídeo · 11 s",
+   "dia": "Sexta, 11/12",
+   "hora": "19h",
+   "tipo": "video",
+   "ideia": "O vídeo que estava guardado: a palavra \"parado\" vira o primeiro livro de uma pilha, os outros caem em cima (romance, didático, infantil, rabiscado, rasgado) e a pilha vira a mensagem no Direct.",
+   "midia": [
+    "midia/SEX.mp4"
+   ],
+   "capa": "midia/capa-SEX.jpg",
+   "dica": "Com música animada e efeitos sonoros.",
+   "legenda": "Tem livro parado aí?\n\nRomance, didático, infantil, rabiscado, rasgado: todo livro serve. Tudo que tem páginas pode virar impacto.\n\nOs que dá para ler vão para bibliotecas públicas, como a @biblioteca_becei, e para hospitais. Os que dá para vender ajudam ONGs e protetores de animais pelo @livrosepatinhas. E os que não têm mais jeito seguem para a reciclagem com a @tramahsustentabilidade.\n\nÉ só mandar uma mensagem no Direct ou pelo site, no link da bio. A gente responde rapidinho.\n\n#DoeLivros #PáginasSolidárias",
+   "versao": 1
+  },
+  {
+   "cod": "STORY-SEX",
+   "titulo": "Story: Tem livro parado aí?",
+   "funcao": "Chama para o vídeo de sexta",
+   "formato": "Story",
+   "dia": "Sexta, 11/12",
+   "hora": "20h",
+   "tipo": "imagem",
+   "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-SEX.jpg"
+   ],
+   "alts": [
+    "Story: Tem livro parado aí? Manda no Direct ou pelo site."
+   ],
+   "legenda": "Sem texto: no Story vai só a imagem.",
+   "versao": 1,
+   "dica": ""
+  },
+  {
+   "cod": "SAB",
+   "titulo": "Ainda sem presente de Natal?",
+   "funcao": "Venda no Livros & Patinhas",
+   "formato": "Carrossel · 5 imagens",
+   "dia": "Sábado, 12/12",
+   "hora": "10h30",
+   "tipo": "carrossel",
+   "ideia": "Um guia de presentes: um livro para cada pessoa da lista (romance, infantil, aventura, suspense curtinho e aquele que ficou na lista), com a foto do acervo decorado e da estante. Termina no Livros & Patinhas: um presente que ajuda um animal.",
+   "midia": [
+    "midia/SAB-1.jpg",
+    "midia/SAB-2.jpg",
+    "midia/SAB-3.jpg",
+    "midia/SAB-4.jpg",
+    "midia/SAB-5.jpg"
+   ],
+   "alts": [
+    "Guia de presentes: ainda sem presente de Natal?",
+    "Tem um livro para cada um: romance para a avó que ama ler, infantil para o sobrinho pequeno.",
+    "Aventura para o amigo viajante, suspense curtinho para quem quase não lê e aquele que ficou na sua lista.",
+    "Tudo isso no acervo do @livrosepatinhas, com marca-páginas e alguns mimos, pelo correio.",
+    "Um presente que ajuda um animal. Chama no Direct do @livrosepatinhas."
+   ],
+   "legenda": "Ainda sem presente de Natal? 📚\n\nTem um livro para cada pessoa da sua lista: romance para a avó que ama ler, infantil para o sobrinho pequeno, aventura para o amigo viajante, suspense curtinho para quem quase não lê... e aquele que ficou na sua lista.\n\nTudo isso no acervo do @livrosepatinhas, com marca-páginas e alguns mimos, pelo correio. E 100% da renda vai para ONGs e protetores de animais.\n\nChama no Direct deles!\n\n#PáginasSolidárias #LivrosEPatinhas #PresenteDeNatal",
+   "versao": 1,
+   "dica": ""
+  },
+  {
+   "cod": "DOM",
+   "titulo": "Um livro, três caminhos",
+   "funcao": "Explica o projeto",
+   "formato": "Carrossel · 5 imagens",
+   "dia": "Domingo, 13/12",
+   "hora": "10h30",
+   "tipo": "carrossel",
+   "ideia": "Os três destinos de um livro doado, cada um com uma foto real: alguém lê de novo (os livros da BECEI), vira ajuda para os animais (o Nick com o cachorro no acervo) e vira papel novo (a reciclagem da Tramah).",
+   "midia": [
+    "midia/DOM-1.jpg",
+    "midia/DOM-2.jpg",
+    "midia/DOM-3.jpg",
+    "midia/DOM-4.jpg",
+    "midia/DOM-5.jpg"
+   ],
+   "alts": [
+    "Você doa um livro. Ele pode seguir três caminhos.",
+    "1. Alguém lê de novo: bibliotecas públicas, como a BECEI, e hospitais, como o Cantinho da Leitura.",
+    "2. Vira ajuda para os animais: vendido no Livros & Patinhas, com 100% da renda para ONGs e protetores de animais.",
+    "3. Vira papel novo: reciclagem com a Tramah. Em novembro, foram 81 kg.",
+    "Tem livro parado aí? Manda no Direct."
+   ],
+   "legenda": "Você doa um livro. Ele pode seguir três caminhos:\n\n1️⃣ Alguém lê de novo: em bibliotecas públicas, como a @biblioteca_becei, e em hospitais, como o Cantinho da Leitura.\n2️⃣ Vira ajuda para os animais: vendido no @livrosepatinhas, com 100% da renda para ONGs e protetores de animais.\n3️⃣ Vira papel novo: o que não dá para ler vai para a reciclagem com a @tramahsustentabilidade. Em novembro, foram 81 kg.\n\nTudo que tem páginas pode virar impacto. Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros",
+   "versao": 1,
+   "dica": ""
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "titulo": "Posts da semana de 14 a 20 de dezembro",
+ "eyebrow": "Páginas Solidárias · Instagram",
+ "intro": "Semana montada com assuntos novos. Terça (2026 em números ou quem faz o Páginas Solidárias), quarta, sexta (Stories do Hospital da Mulher), sábado (como foi a ação) e domingo (o destino especial) entram aqui quando chegarem os números, a história e as fotos.",
+ "pecas": [
+  {
+   "cod": "SEG",
+   "titulo": "Acabou o ano letivo?",
+   "funcao": "Pedido de doação",
+   "formato": "Carrossel · 4 imagens",
+   "dia": "Segunda, 14/12",
+   "hora": "19h",
+   "tipo": "carrossel",
+   "ideia": "Fim das aulas: convite para doar os livros da escola (didáticos, apostilas, paradidáticos, dicionários e livros de inglês), com a foto real das caixas de doação.",
+   "midia": [
+    "midia/SEG-1.jpg",
+    "midia/SEG-2.jpg",
+    "midia/SEG-3.jpg",
+    "midia/SEG-4.jpg"
+   ],
+   "alts": [
+    "Acabou o ano letivo? E os livros da escola?",
+    "Tudo isso pode ser doado: didáticos, apostilas, paradidáticos, dicionários e livros de inglês.",
+    "Cada um ganha um destino: o que dá para usar ganha um novo leitor; o que não dá vira papel novo.",
+    "Antes de guardar, pensa na gente. Manda no Direct."
+   ],
+   "legenda": "Acabou o ano letivo? 📚\n\nAntes de guardar os livros da escola, pensa na gente. Didáticos, apostilas, paradidáticos, dicionários e livros de inglês: tudo que tem páginas pode virar impacto.\n\nO que dá para usar ganha um novo leitor, em bibliotecas, hospitais ou no @livrosepatinhas, com renda para ONGs e protetores de animais. O que não dá vira papel novo com a @tramahsustentabilidade.\n\nManda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros #FimDoAnoLetivo",
+   "versao": 1,
+   "dica": ""
+  },
+  {
+   "cod": "STORY-SEG",
+   "titulo": "Story: Acabou o ano letivo?",
+   "funcao": "Chama para o post de segunda",
+   "formato": "Story",
+   "dia": "Segunda, 14/12",
+   "hora": "20h",
+   "tipo": "imagem",
+   "ideia": "Mostra a capa do post novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-SEG-v3.jpg"
+   ],
+   "alts": [
+    "Story: Acabou o ano letivo? E os livros da escola? Passa no perfil."
+   ],
+   "legenda": "Sem texto: no Story vai só a imagem.",
+   "versao": 1,
+   "dica": ""
+  },
+  {
+   "cod": "QUI",
+   "titulo": "Obrigado a quem doou em 2026",
+   "funcao": "Agradecimento",
+   "formato": "Foto",
+   "dia": "Quinta, 17/12",
+   "hora": "12h30",
+   "tipo": "imagem",
+   "ideia": "Um agradecimento com fotos reais do ano: caixas de doação, livros de colorir, a reciclagem da Tramah e as estantes do acervo.",
+   "midia": [
+    "midia/QUI.jpg"
+   ],
+   "alts": [
+    "Obrigado a quem doou em 2026. Cada caixa virou leitura, ajuda aos animais e papel novo."
+   ],
+   "legenda": "Obrigado a quem doou em 2026 💛\n\nCada caixa que chegou virou leitura em bibliotecas e hospitais, ajuda para os animais pelo @livrosepatinhas e papel novo com a @tramahsustentabilidade.\n\nNada disso acontece sem vocês. Obrigado por confiar no Páginas Solidárias!\n\n#PáginasSolidárias #Obrigado #DoeLivros",
+   "versao": 1,
+   "dica": ""
+  }
+ ]
+}

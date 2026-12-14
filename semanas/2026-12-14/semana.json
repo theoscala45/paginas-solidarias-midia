@@ -1,22 +1,66 @@
 {
  "titulo": "Posts da semana de 14 a 20 de dezembro",
  "eyebrow": "Páginas Solidárias · Instagram",
- "intro": "Segunda e quinta já estão programadas. Terça e quarta estão prontas para você ver. Sexta, sábado e domingo entram quando chegarem as fotos e vídeos da Cultura Inglesa (quinta) e do Hospital da Mulher (sexta).",
+ "intro": "Com a doação de hoje, a proposta é: segunda vira \"894 livros chegaram\" e \"Acabou o ano letivo?\" passa para terça. \"Antes de guardar um livro\" fica guardado para janeiro. Quarta e quinta continuam iguais. Sexta, sábado e domingo entram com as fotos da Cultura Inglesa e do Hospital da Mulher.",
  "pecas": [
   {
    "cod": "SEG",
-   "titulo": "Acabou o ano letivo?",
-   "funcao": "Pedido de doação",
+   "titulo": "894 livros chegaram",
+   "funcao": "Notícia da doação",
    "formato": "Carrossel · 4 imagens",
    "dia": "Segunda, 14/12",
    "hora": "19h",
    "tipo": "carrossel",
+   "versao": 3,
+   "dica": "",
+   "ideia": "A foto real das caixas e sacolas que chegaram (as etiquetas que revelariam o destino especial foram borradas), o destino de cada livro e a volta do suspense: mais 792 livros vão para o destino especial. Termina com: todo livro no Páginas Solidárias tem um destino.",
+   "midia": [
+    "midia/SEG894v3-1.jpg",
+    "midia/SEG894v3-2.jpg",
+    "midia/SEG894v3-3.jpg",
+    "midia/SEG894v3-4.jpg"
+   ],
+   "alts": [
+    "Chegou doação: 894 livros.",
+    "Para onde vão: 59 para a reciclagem com a Tramah e, num destino novo, 43 livros em coreano para a Associação Cristã do Brás.",
+    "Lembra do destino especial? 792 livros vão para lá. Contamos em breve.",
+    "Todo livro no Páginas Solidárias tem um destino. Até livro em coreano. Nada é desperdiçado. Manda no Direct."
+   ],
+   "legenda": "Chegaram 894 livros 📚\n\nE cada um já tem destino:\n♻️ 59 para a reciclagem com a @tramahsustentabilidade\n📖 43 livros em coreano para a Associação Cristã do Brás, um destino novo do Páginas Solidárias\n\nE lembra do destino especial? Mais 792 livros vão para lá... contamos em breve 👀\n\nTodo livro no Páginas Solidárias tem um destino. Até livro em coreano: aqui, nada é desperdiçado.\n\nTem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros"
+  },
+  {
+   "cod": "STORY-SEG",
+   "titulo": "Story: 894 livros chegaram",
+   "funcao": "Chama para o post de segunda",
+   "formato": "Story",
+   "dia": "Segunda, 14/12",
+   "hora": "20h",
+   "tipo": "imagem",
+   "versao": 1,
+   "dica": "",
+   "ideia": "Mostra a capa do post novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-SEG894.jpg"
+   ],
+   "alts": [
+    "Story: Chegaram 894 livros. Cada um já tem destino. Passa no perfil."
+   ],
+   "legenda": "Sem texto: no Story vai só a imagem."
+  },
+  {
+   "cod": "TER",
+   "titulo": "Acabou o ano letivo?",
+   "funcao": "Pedido de doação",
+   "formato": "Carrossel · 4 imagens",
+   "dia": "Terça, 15/12",
+   "hora": "12h30",
+   "tipo": "carrossel",
    "ideia": "Fim das aulas: convite para doar os livros da escola (didáticos, apostilas, paradidáticos, dicionários e livros de inglês), com a foto real das caixas de doação.",
    "midia": [
-    "midia/SEG-1.jpg",
-    "midia/SEG-2.jpg",
-    "midia/SEG-3.jpg",
-    "midia/SEG-4.jpg"
+    "midia/TERL-1.jpg",
+    "midia/TERL-2.jpg",
+    "midia/TERL-3.jpg",
+    "midia/TERL-4.jpg"
    ],
    "alts": [
     "Acabou o ano letivo? E os livros da escola?",
@@ -25,54 +69,8 @@
     "Antes de guardar, pensa na gente. Manda no Direct."
    ],
    "legenda": "Acabou o ano letivo? 📚\n\nAntes de guardar os livros da escola, pensa na gente. Didáticos, apostilas, paradidáticos, dicionários e livros de inglês: tudo que tem páginas pode virar impacto.\n\nO que dá para usar ganha um novo leitor, em bibliotecas, hospitais ou no @livrosepatinhas, com renda para ONGs e protetores de animais. O que não dá vira papel novo com a @tramahsustentabilidade.\n\nManda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros #FimDoAnoLetivo",
-   "versao": 1,
+   "versao": 2,
    "dica": ""
-  },
-  {
-   "cod": "STORY-SEG",
-   "titulo": "Story: Acabou o ano letivo?",
-   "funcao": "Chama para o post de segunda",
-   "formato": "Story",
-   "dia": "Segunda, 14/12",
-   "hora": "20h",
-   "tipo": "imagem",
-   "ideia": "Mostra a capa do post novo e convida para ver no perfil.",
-   "midia": [
-    "midia/STORY-SEG-v3.jpg"
-   ],
-   "alts": [
-    "Story: Acabou o ano letivo? E os livros da escola? Passa no perfil."
-   ],
-   "legenda": "Sem texto: no Story vai só a imagem.",
-   "versao": 1,
-   "dica": ""
-  },
-  {
-   "cod": "TER",
-   "titulo": "Antes de guardar um livro, responda 3 perguntas",
-   "funcao": "Pedido de doação",
-   "formato": "Carrossel · 5 imagens",
-   "dia": "Terça, 15/12",
-   "hora": "12h30",
-   "tipo": "carrossel",
-   "versao": 1,
-   "dica": "",
-   "ideia": "Um formato novo, de perguntas: você vai ler de novo? Faz mais de um ano que ele está parado? Alguém poderia aproveitar? Se respondeu igual, o livro está pronto para doar.",
-   "midia": [
-    "midia/TER-1.jpg",
-    "midia/TER-2.jpg",
-    "midia/TER-3.jpg",
-    "midia/TER-4.jpg",
-    "midia/TER-5.jpg"
-   ],
-   "alts": [
-    "Antes de guardar um livro, responda 3 perguntas.",
-    "Pergunta 1: você vai ler de novo? Não.",
-    "Pergunta 2: faz mais de um ano que ele está parado? Sim.",
-    "Pergunta 3: alguém poderia aproveitar? Sim.",
-    "Respondeu igual? Esse livro está pronto para doar. Manda no Direct."
-   ],
-   "legenda": "Antes de guardar um livro, responda 3 perguntas 📚\n\n1. Você vai ler de novo?\n2. Faz mais de um ano que ele está parado?\n3. Alguém poderia aproveitar?\n\nSe respondeu não, sim e sim, esse livro está pronto para doar. Tudo que tem páginas pode virar impacto.\n\nManda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros"
   },
   {
    "cod": "QUA",

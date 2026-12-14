@@ -1,7 +1,7 @@
 {
  "titulo": "Posts da semana de 14 a 20 de dezembro",
  "eyebrow": "Páginas Solidárias · Instagram",
- "intro": "Semana montada com assuntos novos. Terça (2026 em números ou quem faz o Páginas Solidárias), quarta, sexta (Stories do Hospital da Mulher), sábado (como foi a ação) e domingo (o destino especial) entram aqui quando chegarem os números, a história e as fotos.",
+ "intro": "Segunda e quinta já estão programadas. Terça e quarta estão prontas para você ver. Sexta, sábado e domingo entram quando chegarem as fotos e vídeos da Cultura Inglesa (quinta) e do Hospital da Mulher (sexta).",
  "pecas": [
   {
    "cod": "SEG",
@@ -46,6 +46,69 @@
    "legenda": "Sem texto: no Story vai só a imagem.",
    "versao": 1,
    "dica": ""
+  },
+  {
+   "cod": "TER",
+   "titulo": "Antes de guardar um livro, responda 3 perguntas",
+   "funcao": "Pedido de doação",
+   "formato": "Carrossel · 5 imagens",
+   "dia": "Terça, 15/12",
+   "hora": "12h30",
+   "tipo": "carrossel",
+   "versao": 1,
+   "dica": "",
+   "ideia": "Um formato novo, de perguntas: você vai ler de novo? Faz mais de um ano que ele está parado? Alguém poderia aproveitar? Se respondeu igual, o livro está pronto para doar.",
+   "midia": [
+    "midia/TER-1.jpg",
+    "midia/TER-2.jpg",
+    "midia/TER-3.jpg",
+    "midia/TER-4.jpg",
+    "midia/TER-5.jpg"
+   ],
+   "alts": [
+    "Antes de guardar um livro, responda 3 perguntas.",
+    "Pergunta 1: você vai ler de novo? Não.",
+    "Pergunta 2: faz mais de um ano que ele está parado? Sim.",
+    "Pergunta 3: alguém poderia aproveitar? Sim.",
+    "Respondeu igual? Esse livro está pronto para doar. Manda no Direct."
+   ],
+   "legenda": "Antes de guardar um livro, responda 3 perguntas 📚\n\n1. Você vai ler de novo?\n2. Faz mais de um ano que ele está parado?\n3. Alguém poderia aproveitar?\n\nSe respondeu não, sim e sim, esse livro está pronto para doar. Tudo que tem páginas pode virar impacto.\n\nManda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros"
+  },
+  {
+   "cod": "QUA",
+   "titulo": "O que livro usado fez em 2026",
+   "funcao": "Prestação de contas do ano",
+   "formato": "Vídeo · 13 s",
+   "dia": "Quarta, 16/12",
+   "hora": "19h",
+   "tipo": "video",
+   "versao": 1,
+   "ideia": "Começa com \"O que livro usado fez em 2026\" e o número conta: 1.280 livros vendidos no Livros & Patinhas, R$ 44.450 arrecadados e 100% doados, 38 projetos, 4.162 livros para a BECEI e 2.465 kg reciclados. Termina com \"E em 2027 tem mais\". São os números que já temos, até 9 de novembro; se você mandar os números atualizados, eu troco.",
+   "midia": [
+    "midia/QUA.mp4"
+   ],
+   "capa": "midia/capa-QUA.jpg",
+   "dica": "Com a música \"Contagem\" e efeitos sonoros.",
+   "legenda": "O que livro usado fez em 2026 📚🐾\n\n📚 1.280 livros vendidos no @livrosepatinhas\n💰 R$ 44.450 arrecadados, 100% doados\n🐾 38 projetos beneficiados\n📖 4.162 livros doados à @biblioteca_becei\n♻️ 2.465 kg de papel reciclado com a @tramahsustentabilidade\n\nTudo isso com livros que estavam parados em alguma estante. E em 2027 tem mais.\n\nTem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n(Dados até 9 de novembro de 2026.)\n\n#PáginasSolidárias #DoeLivros #Retrospectiva2026"
+  },
+  {
+   "cod": "STORY-QUA",
+   "titulo": "Story: O que livro usado fez em 2026",
+   "funcao": "Chama para o vídeo de quarta",
+   "formato": "Story",
+   "dia": "Quarta, 16/12",
+   "hora": "20h",
+   "tipo": "imagem",
+   "versao": 1,
+   "dica": "",
+   "ideia": "Mostra a capa do vídeo novo e convida para ver no perfil.",
+   "midia": [
+    "midia/STORY-QUA.jpg"
+   ],
+   "alts": [
+    "Story: O que livro usado fez em 2026? Os números estão no vídeo de hoje."
+   ],
+   "legenda": "Sem texto: no Story vai só a imagem."
   },
   {
    "cod": "QUI",

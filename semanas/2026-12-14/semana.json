@@ -73,6 +73,31 @@
    "dica": ""
   },
   {
+   "cod": "QUA1",
+   "titulo": "Chegaram mais 901 livros",
+   "funcao": "Mostrar a doação que chegou na terça, com as fotos do dia",
+   "formato": "Carrossel (4 imagens)",
+   "dia": "Quarta, 16/12",
+   "hora": "12h30",
+   "tipo": "carrossel",
+   "versao": 2,
+   "dica": "Sem música (é carrossel de fotos).",
+   "ideia": "Só fotos reais do dia: porta-malas, banco de trás lotado, o outro lado do carro e as caixas no chão. Mostra o total, sem dizer quanto vai para cada lugar.",
+   "midia": [
+    "midia/D901v2-1.jpg",
+    "midia/D901v2-2.jpg",
+    "midia/D901v2-3.jpg",
+    "midia/D901v2-4.jpg"
+   ],
+   "alts": [
+    "15 de dezembro: chegaram mais 901 livros. Porta-malas cheio de caixas.",
+    "Banco de trás lotado de caixas de livros.",
+    "Do outro lado do carro, mais caixas.",
+    "Caixas de livros no chão. Obrigado a quem doou! Cada livro vai ganhar um destino. Manda no Direct."
+   ],
+   "legenda": "15 de dezembro: chegaram mais 901 livros 📚\n\nPorta-malas cheio, banco de trás lotado e mais caixas do outro lado.\n\nCada um desses livros vai ganhar um destino. Obrigado a quem doou!\n\nTem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n#PáginasSolidárias #DoeLivros"
+  },
+  {
    "cod": "QUA",
    "titulo": "O que livro usado fez em 2026",
    "funcao": "Prestação de contas do ano",
@@ -80,14 +105,14 @@
    "dia": "Quarta, 16/12",
    "hora": "19h",
    "tipo": "video",
-   "versao": 1,
+   "versao": 3,
    "ideia": "Começa com \"O que livro usado fez em 2026\" e o número conta: 1.280 livros vendidos no Livros & Patinhas, R$ 44.450 arrecadados e 100% doados, 38 projetos, 4.162 livros para a BECEI e 2.465 kg reciclados. Termina com \"E em 2027 tem mais\". São os números que já temos, até 9 de novembro; se você mandar os números atualizados, eu troco.",
    "midia": [
-    "midia/QUA.mp4"
+    "midia/QUAv3.mp4"
    ],
    "capa": "midia/capa-QUA.jpg",
    "dica": "Com a música \"Contagem\" e efeitos sonoros.",
-   "legenda": "O que livro usado fez em 2026 📚🐾\n\n📚 1.280 livros vendidos no @livrosepatinhas\n💰 R$ 44.450 arrecadados, 100% doados\n🐾 38 projetos beneficiados\n📖 4.162 livros doados à @biblioteca_becei\n♻️ 2.465 kg de papel reciclado com a @tramahsustentabilidade\n\nTudo isso com livros que estavam parados em alguma estante. E em 2027 tem mais.\n\nTem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n(Dados até 9 de novembro de 2026.)\n\n#PáginasSolidárias #DoeLivros #Retrospectiva2026"
+   "legenda": "O que livro usado fez em 2026 📚🐾\n\n📚 Mais de 2.000 livros doados ao @livrosepatinhas\n🛒 1.371 livros vendidos no @livrosepatinhas\n💰 R$ 47.950 arrecadados, 100% doados para ONGs e protetores de animais\n🐾 42 ONGs e protetores beneficiados\n📖 4.300 livros doados a bibliotecas comunitárias, como a @biblioteca_becei\n🏥 Mais de 500 livros no Cantinho da Leitura Páginas Solidárias, no Hospital Infantil Darcy Vargas\n♻️ 2.546 kg de papel reciclado com a @tramahsustentabilidade\n\nE só em dezembro já chegaram 2.032 livros. Tudo isso com livros que estavam parados em alguma estante. E em 2027 tem mais.\n\nTem livro parado aí? Manda no Direct ou pelo site, no link da bio.\n\n(Números atualizados em 15 de dezembro de 2026.)\n\n#PáginasSolidárias #DoeLivros #Retrospectiva2026"
   },
   {
    "cod": "STORY-QUA",
@@ -121,7 +146,7 @@
     "midia/QUI.jpg"
    ],
    "alts": [
-    "Obrigado a quem doou em 2026. Cada caixa virou leitura, ajuda aos animais e papel novo."
+    "Obrigado a quem doou em 2026."
    ],
    "legenda": "Obrigado a quem doou em 2026 💛\n\nCada caixa que chegou virou leitura em bibliotecas e hospitais, ajuda para os animais pelo @livrosepatinhas e papel novo com a @tramahsustentabilidade.\n\nNada disso acontece sem vocês. Obrigado por confiar no Páginas Solidárias!\n\n#PáginasSolidárias #Obrigado #DoeLivros",
    "versao": 1,
